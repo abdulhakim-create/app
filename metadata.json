@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: STAYSPACE",
+  "description": "Premium boarding house (kost) search and management platform with a modern Frosted Glass aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

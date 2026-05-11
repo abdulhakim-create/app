@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "id": "1777864883611",
+      "email": "dua@gmail.com",
+      "password": "$2b$10$O0NgjQ.weOyGO1pF5eQaHOX2dN7Wnw/AIdysRh9FJpoGoZirxI2GC",
+      "name": "dua",
+      "role": "user"
+    },
+    {
+      "id": "1777865023066",
+      "email": "Stayspace@gmail.com",
+      "password": "$2b$10$Joldf4XSK8w25Sd5zkUsEunKhqXqXCGiUAo7syuMvq62366hdArWi",
+      "name": "OwnerStaySpace",
+      "role": "owner"
+    }
+  ],
+  "kosts": [
+    {
+      "id": "1",
+      "name": "Kost Exclusive Menteng",
+      "location": "Jakarta Pusat",
+      "price": 3500000,
+      "type": "Campur",
+      "rating": 4.8,
+      "images": [
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800"
+      ],
+      "facilities": [
+        "AC",
+        "WiFi",
+        "Kamar Mandi Dalam",
+        "Parkir"
+      ],
+      "description": "Kost mewah di jantung Jakarta dengan akses mudah ke perkantoran Sudirman dan Thamrin.",
+      "contact": "081234567890",
+      "ownerId": "owner1",
+      "nearCampus": false
+    },
+    {
+      "id": "2",
+      "name": "Kost Putri Melati",
+      "location": "Sleman, Yogyakarta",
+      "price": 1200000,
+      "type": "Putri",
+      "rating": 4.5,
+      "images": [
+        "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&q=80&w=800"
+      ],
+      "facilities": [
+        "WiFi",
+        "Kamar Mandi Dalam",
+        "Laundry"
+      ],
+      "description": "Kost khusus putri yang aman dan nyaman, dekat dengan kampus UGM.",
+      "contact": "08987654321",
+      "ownerId": "owner2",
+      "nearCampus": true
+    },
+    {
+      "id": "3",
+      "name": "StaySpace Co-Living",
+      "location": "Bandung",
+      "price": 2500000,
+      "type": "Campur",
+      "rating": 4.9,
+      "images": [
+        "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&q=80&w=800"
+      ],
+      "facilities": [
+        "AC",
+        "WiFi",
+        "Gym",
+        "Coworking Space"
+      ],
+      "description": "Konsep co-living modern untuk digital nomad dan pekerja kreatif.",
+      "contact": "081122334455",
+      "ownerId": "owner3",
+      "nearCampus": false
+    },
+    {
+      "name": "Kost putra UMM",
+      "location": "Malang",
+      "price": 800,
+      "type": "Putra",
+      "description": "Deket kampus UMM,UNISMA,UB",
+      "contact": "081234567798",
+      "facilities": [
+        "AC",
+        "WIFI",
+        "KASUR",
+        "LISTRIK"
+      ],
+      "image": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 5,
+      "ownerId": "1777865023066",
+      "id": "1777865153410",
+      "nearCampus": true
+    },
+    {
+      "name": "StaySpace",
+      "location": "Malang",
+      "price": 900,
+      "type": "Campur",
+      "description": "5 menit ke UMM,10 menit ke UNISMA,15 menit ke UB",
+      "contact": "081521560291",
+      "facilities": [
+        "AC",
+        "WIFI",
+        "LISTRIK",
+        "KM DALAM",
+        "WATER HIETER"
+      ],
+      "image": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 5,
+      "ownerId": "1777865023066",
+      "id": "1777865421826",
+      "nearCampus": true
+    }
+  ],
+  "favorites": [
+    {
+      "userId": "1777864883611",
+      "kostId": "1777865153410"
+    }
+  ]
+}
